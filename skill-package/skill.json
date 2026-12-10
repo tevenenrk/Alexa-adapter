@@ -1,0 +1,41 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "Note Keeper",
+          "summary": "Dictate a note on your watch - Gemini tidies it up and saves it to Google Keep.",
+          "description": "Private skill. Dictate a note, it is cleaned up by Google Gemini and saved as a Google Keep note or checklist.",
+          "examplePhrases": [
+            "Alexa, ask note keeper to note buy milk and eggs",
+            "Alexa, tell note keeper to remember the meeting is at five",
+            "Alexa, open note keeper"
+          ],
+          "keywords": [
+            "notes",
+            "keep",
+            "gemini"
+          ]
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Private skill for personal use.",
+      "category": "PRODUCTIVITY",
+      "distributionCountries": []
+    },
+    "apis": {
+      "custom": {}
+    },
+    "manifestVersion": "1.0",
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "locales": {
+        "en-US": {}
+      }
+    }
+  }
+}

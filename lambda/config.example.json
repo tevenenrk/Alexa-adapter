@@ -1,0 +1,12 @@
+{
+  "gemini_api_key": "WKLEJ_KLUCZ_Z_AI_STUDIO",
+  "gemini_model": "gemini-flash-latest",
+  "note_language": "polski",
+
+  "google_email": "twoj.adres@gmail.com",
+  "google_master_token": "aas_et/WKLEJ_MASTER_TOKEN",
+  "keep_label": "Alexa",
+
+  "alexa_skill_id": "amzn1.ask.skill.WKLEJ_ID_SKILLA",
+  "allowed_user_ids": []
+}

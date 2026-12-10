@@ -1,0 +1,6 @@
+# Tylko dla trybu własnego serwera (lambda/server.py)
+-r lambda/requirements.txt
+flask>=3.0
+cryptography>=43
+certifi
+gunicorn>=22

@@ -1,0 +1,112 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "note keeper",
+      "intents": [
+        {
+          "name": "CreateNoteIntent",
+          "slots": [
+            {
+              "name": "note",
+              "type": "AMAZON.SearchQuery",
+              "samples": [
+                "{note}",
+                "note {note}",
+                "it's {note}"
+              ]
+            }
+          ],
+          "samples": [
+            "note {note}",
+            "note that {note}",
+            "note down {note}",
+            "write {note}",
+            "write down {note}",
+            "save {note}",
+            "save a note {note}",
+            "add {note}",
+            "add a note {note}",
+            "make a note {note}",
+            "take a note {note}",
+            "remember {note}",
+            "remember that {note}",
+            "new note {note}",
+            "create a note {note}",
+            "to note {note}",
+            "to note that {note}",
+            "to write down {note}",
+            "to write {note}",
+            "to save {note}",
+            "to add {note}",
+            "to remember {note}",
+            "to remember that {note}",
+            "to take a note {note}",
+            "to make a note {note}",
+            "to add a note {note}",
+            "to save a note {note}",
+            "to create a note {note}",
+            "take a note",
+            "make a note",
+            "new note",
+            "create a note",
+            "add a note",
+            "to take a note"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": []
+    },
+    "dialog": {
+      "intents": [
+        {
+          "name": "CreateNoteIntent",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "note",
+              "type": "AMAZON.SearchQuery",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.Note"
+              }
+            }
+          ]
+        }
+      ],
+      "delegationStrategy": "SKILL_RESPONSE"
+    },
+    "prompts": [
+      {
+        "id": "Elicit.Slot.Note",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "What should I note?"
+          }
+        ]
+      }
+    ]
+  }
+}
